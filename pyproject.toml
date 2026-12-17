@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reasoning-trace-loop-pruner"
+version = "0.1.0"
+description = "Detects circular hesitation and backtracking loops in Chain-of-Thought token streams and triggers early-exit checkpoints"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+reasoning-trace-loop-pruner = "reasoning_trace_loop_pruner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reasoning_trace_loop_pruner*"]
